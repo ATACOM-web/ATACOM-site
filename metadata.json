@@ -1,0 +1,6 @@
+{
+  "name": "Công ty TNHH Thiết bị ATACOM",
+  "description": "Cung cấp thiết bị máy tính, hạ tầng mạng, phần mềm bản quyền và dịch vụ thi công hệ thống CNTT trọn gói tại Hà Nội và toàn quốc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
